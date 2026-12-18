@@ -17,7 +17,7 @@ The project also includes an informational website in Portuguese where users can
 
 Online scams are becoming increasingly sophisticated. Fraudulent messages often impersonate trusted organizations, create artificial urgency, request sensitive information, or pressure victims into making unexpected payments.
 
-TrustLens aims to make scam awareness more accessible by helping users recognize these warning signs before taking action.
+Scamnyx aims to make scam awareness more accessible by helping users recognize these warning signs before taking action.
 
 Instead of simply searching for suspicious keywords, the application evaluates several indicators and their context to produce an understandable risk assessment.
 
