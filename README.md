@@ -1,4 +1,4 @@
-# 🛡️ TrustLens
+# 🛡️ Scamnyx
 
 ### 🛡️ See the signs. Stay protected.
 
