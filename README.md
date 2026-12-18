@@ -2,7 +2,7 @@
 
 ### 🛡️ See the signs. Stay protected.
 
-**TrustLens** is a privacy-focused cybersecurity application that helps users identify suspicious messages and links through local analysis, clear risk assessments, and practical safety recommendations.
+**Scamnyx** is a privacy-focused cybersecurity application that helps users identify suspicious messages and links through local analysis, clear risk assessments, and practical safety recommendations.
 
 The project also includes an informational website in Portuguese where users can learn about the application and download the Windows installer.
 
