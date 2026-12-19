@@ -83,7 +83,7 @@ The checker uses a partial local list of common public suffixes and brand names.
 
 ### 🚦 Risk Classification
 
-TrustLens provides four possible results:
+Scamnyx provides four possible results:
 
 | Risk Level | Description |
 |---|---|
