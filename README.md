@@ -40,7 +40,7 @@ Instead of simply searching for suspicious keywords, the application evaluates s
 
 ### 🧠 Context-Aware Risk Detection
 
-TrustLens goes beyond individual keywords by examining how suspicious elements appear together.
+Scamnyx goes beyond individual keywords by examining how suspicious elements appear together.
 
 For example:
 
