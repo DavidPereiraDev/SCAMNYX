@@ -232,7 +232,7 @@ The structure shown above represents the project's documented layout. Some suppo
 1. Download `Scamnyx-Setup.exe` from the project website or the published repository files.
 2. Open the installer on a Windows computer.
 3. Follow the installation instructions.
-4. Launch TrustLens from the installed shortcut.
+4. Launch Scamnyx from the installed shortcut.
 5. Enter a message to begin analyzing potential scam indicators.
 
 **The installer is intended for Windows devices.**
