@@ -119,7 +119,7 @@ User privacy is a core design priority.
 
 ## 🖥️ Windows Application
 
-TrustLens includes a native Windows desktop application built using **C# and Windows Forms**.
+Scamnyx includes a native Windows desktop application built using **C# and Windows Forms**.
 
 The application provides an interface for entering suspicious messages, running an analysis, and reviewing the results.
 
