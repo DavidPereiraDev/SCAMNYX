@@ -229,7 +229,7 @@ The structure shown above represents the project's documented layout. Some suppo
 
 ### 📦 Option 1 — Windows Installer
 
-1. Download `TrustLens-Setup.exe` from the project website or the published repository files.
+1. Download `Scamnyx-Setup.exe` from the project website or the published repository files.
 2. Open the installer on a Windows computer.
 3. Follow the installation instructions.
 4. Launch TrustLens from the installed shortcut.
